@@ -112,7 +112,7 @@ try{
  const payload={fullName:document.getElementById('fullName').value.trim(),contact:document.getElementById('contact').value.trim(),interest:document.getElementById('interest').value,note:document.getElementById('note').value.trim(),consent:document.getElementById('consent').checked,website:document.getElementById('website').value};
  const ctl=new AbortController();const timeout=setTimeout(()=>ctl.abort(),14000);
  let response;
- try{response=await fetch('https://api.rpcnode.ir/psi/register',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:ctl.signal,cache:'no-store'})}finally{clearTimeout(timeout)}
+ try{response=await fetch('https://rpcnode.omegadn.ir/psi/register',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:ctl.signal,cache:'no-store'})}finally{clearTimeout(timeout)}
  const result=await response.json();
  if(!response.ok||!result.ok)throw new Error('not_saved');
  statusLine.className='status success';

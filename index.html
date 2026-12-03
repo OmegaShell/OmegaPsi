@@ -58,7 +58,15 @@ html[lang=en] body,html[lang=en] input,html[lang=en] select,html[lang=en] textar
 html[lang=ar] body{font-family:Vazirmatn,Arial,sans-serif}
 @media(max-width:540px){header{height:auto;min-height:75px;flex-wrap:wrap;gap:9px;padding:11px 0}.header-tools{gap:9px}.back{font-size:11px}.locale-picker{min-width:78px;font-size:11px;padding:5px 6px}.brand{gap:7px}}
 </style>
-</head>
+<style id="omega-page-motion">
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:omega-page-out 200ms cubic-bezier(.22,.61,.36,1) both}
+::view-transition-new(root){animation:omega-page-in 290ms cubic-bezier(.22,.61,.36,1) both}
+@keyframes omega-page-out{to{opacity:.65;transform:translateX(-18px)}}
+@keyframes omega-page-in{from{opacity:.65;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}
+@supports not selector(::view-transition-new(root)){@media(prefers-reduced-motion:no-preference){body{animation:omega-entry-fade 180ms ease-out both}@keyframes omega-entry-fade{from{opacity:.72}to{opacity:1}}}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+</style></head>
 <body>
 <div class="wrap">
 <header>
@@ -110,6 +118,6 @@ html[lang=ar] body{font-family:Vazirmatn,Arial,sans-serif}
 </div>
 <script defer src="/shared/omega-locale.js?v=2"></script>
 <script defer src="/psi/locale.js?v=1"></script>
-<script defer src="/shared/omega-chat.js?v=2"></script>
+<script defer src="/shared/omega-chat.js?v=3"></script>
 </body>
 </html>

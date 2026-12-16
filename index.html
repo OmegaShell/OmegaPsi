@@ -1,115 +1,406 @@
 <!doctype html>
-<html lang="fa" dir="rtl" data-omega-i18n>
+<html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#ffffff">
-<meta name="description" data-i18n-attr="content:description" content="Ω·Ψ — در حال ساخت. برای دریافت خبر نسخه آزمایشی ثبت‌نام کنید.">
-<title data-i18n="title">امگا سای | در حال توسعه</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#142039;--muted:#707988;--line:#e0e5eb;--red:#d71920;--green:#006f53;--paper:#fff;--soft:#f6f8f9}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Vazirmatn,Outfit,sans-serif;font-size:14px}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1080px,calc(100% - 48px));margin:auto}
-header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:13px;direction:ltr;font:700 19px Outfit,sans-serif;letter-spacing:-.5px}
-.logo{width:41px;height:41px;display:inline-flex;align-items:center;justify-content:center;color:var(--red)}.logo svg{display:block;width:100%;height:100%}.greek{font-family:Arial,'DejaVu Sans',sans-serif;font-weight:400;letter-spacing:0;font-variant:normal}
-.back{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);transition:color .2s}
-.back:hover{color:var(--red)}
-main{min-height:calc(100dvh - 160px);display:grid;grid-template-columns:1fr 420px;align-items:center;column-gap:68px;padding:55px 0 65px}
-.intro{min-width:0}
-.eyebrow{font:600 11px Vazirmatn,Outfit,sans-serif;color:var(--green);text-align:start}
-.psi-image{display:block;width:min(325px,80%);height:auto;margin:24px auto 18px}
-h1{font-size:clamp(29px,3.5vw,43px);line-height:1.55;margin:18px 0 12px;letter-spacing:-.8px}
-.subtitle{color:var(--muted);font-size:15px;line-height:2.25;max-width:440px;margin:0}
-.accent{width:52px;height:3px;background:var(--green);border-radius:4px;margin:27px 0 22px}
-.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid var(--line);border-radius:99px;color:var(--muted);font-size:11px}
-.form-card{border:1px solid var(--line);border-radius:18px;padding:30px;background:#fff;box-shadow:0 12px 40px #15243b0b}
-.form-card h2{font-size:20px;margin:0 0 8px;letter-spacing:-.3px}
-.form-card .note{color:var(--muted);font-size:12px;line-height:2;margin:0 0 23px}
-label{display:block;font-size:12px;font-weight:500;margin:15px 0 8px}
-small.req{color:var(--red)}
-input,select,textarea{font:13px Vazirmatn,sans-serif;width:100%;border:1px solid #d8dee5;border-radius:10px;outline:none;background:#fff;color:var(--ink);padding:12px 13px;transition:border-color .15s,box-shadow .15s}
-input:focus,select:focus,textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px #006f5313}
-textarea{resize:vertical;min-height:76px;max-height:150px}
-input::placeholder,textarea::placeholder{color:#a0a9b5}
-.consent{display:flex;align-items:flex-start;gap:9px;line-height:1.9;color:var(--muted);font-size:11px;margin:15px 0 19px;cursor:pointer}
-.consent input{width:15px;height:15px;flex:none;margin:4px 0 0;accent-color:var(--green)}
-button.submit{width:100%;border:none;border-radius:10px;min-height:46px;padding:11px 20px;background:var(--green);color:white;cursor:pointer;font:600 13px Vazirmatn,sans-serif}
-button.submit:disabled{opacity:.55;cursor:wait}
-.status{margin:13px 0 0;font-size:12px;line-height:1.9;min-height:23px;color:var(--muted)}
-.status.error{color:#b42328}
-.status.success{color:var(--green)}
-.privacy{margin:13px 0 0;color:#8c95a3;font-size:10px;line-height:1.85}
-.trap{position:absolute!important;inset:0 auto auto 0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;opacity:0;pointer-events:none}
-footer{min-height:72px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;color:#9ba3ae;font:11px Outfit,Vazirmatn,sans-serif}
-@media(max-width:860px){main{grid-template-columns:1fr;gap:36px;padding:38px 0 50px}.intro{text-align:center}.eyebrow{text-align:center}.accent{margin:21px auto}.subtitle{margin:auto}.psi-image{width:min(250px,68%);margin:10px auto}.form-card{max-width:520px;width:100%;margin:auto}}
-@media(max-width:540px){.wrap{width:calc(100% - 34px)}header{height:75px}.brand{font-size:16px}.logo{width:31px;height:31px}main{padding-top:28px;gap:31px}.form-card{padding:22px 19px}.intro h1{font-size:30px}.subtitle{font-size:13px}footer{font-size:10px}}
-.header-tools{display:flex;align-items:center;gap:14px;min-width:0}
-.locale-picker{font:500 12px Vazirmatn,Outfit,sans-serif;width:auto;min-width:92px;padding:7px 9px;border-radius:8px;cursor:pointer}
-.back span:first-child{display:inline-block}
-html[dir=ltr] .back span:first-child{transform:scaleX(-1)}
-html[lang=en] body,html[lang=en] input,html[lang=en] select,html[lang=en] textarea,html[lang=en] button.submit{font-family:Outfit,Vazirmatn,sans-serif}
-html[lang=ar] body{font-family:Vazirmatn,Arial,sans-serif}
-@media(max-width:540px){header{height:auto;min-height:75px;flex-wrap:wrap;gap:9px;padding:11px 0}.header-tools{gap:9px}.back{font-size:11px}.locale-picker{min-width:78px;font-size:11px;padding:5px 6px}.brand{gap:7px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Ω·Ψ Chain Analysis &amp; Explorer | TRON USDT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="explorer.css?v=1">
 </head>
 <body>
-<div class="wrap">
-<header>
-<div class="header-tools"><a class="back" href="/" data-i18n-attr="aria-label:back" aria-label="بازگشت به امگا شل"><span aria-hidden="true">→</span><span data-i18n="back">بازگشت به امگا شل</span></a>
-<select class="locale-picker" data-locale-picker data-i18n-attr="aria-label:language" aria-label="زبان"><option lang="fa" value="fa" selected>فارسی</option><option lang="en" value="en">English</option><option lang="ar" value="ar">العربية</option></select></div>
-<a class="brand" href="/"><span class="logo" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M47.2 95.9 A46 46 0 1 1 52.8 95.9 M4 96H47.2 M52.8 96H96" stroke="currentColor" stroke-width="5.6" stroke-linecap="butt"/></svg></span><span>OMEGA SHELL</span></a>
-</header>
-<main>
-<section class="intro">
-<div class="eyebrow" data-i18n="eyebrow">امگا / سای / دسترسی زودهنگام</div>
-<svg class="psi-image" viewBox="0 0 340 285" role="img" data-i18n-attr="aria-label:symbol" aria-label="نماد سای درون دایره">
-<circle cx="170" cy="137" r="111" fill="none" stroke="#dce5e4" stroke-width="1.7"/>
-<circle cx="170" cy="137" r="98" fill="#f8faf9"/>
-<path d="M108 83v39c0 35 19 58 62 58s62-23 62-58V83M170 80v151M135 231h70" fill="none" stroke="#142039" stroke-width="8" stroke-linecap="butt" stroke-linejoin="round"/>
-<circle cx="170" cy="80" r="5.4" fill="#d71920"/>
-<path d="M91 223a111 111 0 0 0 158-4" fill="none" stroke="#006f53" stroke-width="3" stroke-linecap="round"/>
-</svg>
-<span class="chip"><span class="greek" dir="ltr">Ω · Ψ</span><span aria-hidden="true">/</span><span data-i18n="coming">به‌زودی</span></span>
-<h1 data-i18n="heading">در حال شکل‌گیری</h1>
-<p class="subtitle" data-i18n="subtitle">Ω·Ψ هنوز در دست توسعه است. اگر دوست دارید جزو اولین کسانی باشید که نسخه آزمایشی را تجربه می‌کنند، نام خودتان را در فهرست دسترسی زودهنگام ثبت کنید.</p>
-<div class="accent" aria-hidden="true"></div>
-</section>
-<section class="form-card" data-i18n-attr="aria-label:beta" aria-label="پیش‌ثبت‌نام نسخه بتا">
-<h2 data-i18n="beta">پیش‌ثبت‌نام نسخه بتا</h2>
-<p class="note" data-i18n="note">اطلاعات کوتاهتان را ثبت کنید تا هنگام آماده‌شدن نسخه آزمایشی با شما تماس بگیریم.</p>
-<form id="beta-form" autocomplete="on">
-<label for="fullName"><span data-i18n="fullName">نام و نام خانوادگی</span> <small class="req">*</small></label>
-<input id="fullName" dir="auto" name="name" maxlength="90" minlength="2" required data-i18n-attr="placeholder:namePlaceholder" placeholder="نام شما">
-<label for="contact"><span data-i18n="contact">ایمیل یا شناسه تلگرام</span> <small class="req">*</small></label>
-<input id="contact" name="contact" maxlength="110" minlength="5" required data-i18n-attr="placeholder:contactPlaceholder" placeholder="name@example.com یا @username" dir="auto">
-<label for="interest" data-i18n="interest">زمینه علاقه‌مندی</label>
-<select id="interest" name="interest">
-<option value="early-access" data-i18n="earlyAccess">استفاده از نسخه بتا</option>
-<option value="product-updates" data-i18n="productUpdates">اطلاع از انتشار محصول</option>
-<option value="collaboration" data-i18n="collaboration">همکاری و توسعه</option>
-<option value="other" data-i18n="other">سایر</option>
-</select>
-<label for="note" data-i18n="optionalNote">توضیح (اختیاری)</label>
-<textarea id="note" dir="auto" name="note" maxlength="500" data-i18n-attr="placeholder:notePlaceholder" placeholder="اگر نکته‌ای دارید، اینجا بنویسید…"></textarea>
-<label class="consent"><input id="consent" type="checkbox" required> <span data-i18n="consent">موافقم اطلاعاتم فقط برای بررسی درخواست دسترسی بتا و تماس درباره Ω·Ψ نگهداری شود.</span></label>
-<div class="trap" aria-hidden="true"><label for="website" data-i18n="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-<button type="submit" class="submit" id="submit" data-i18n="submit">ثبت درخواست</button>
-<p id="status" role="status" aria-live="polite" class="status"></p>
-<p class="privacy" data-i18n="privacy">اطلاعات شما عمومی نمایش داده نمی‌شود. در حال حاضر ثبت‌نام به معنی دسترسی قطعی به نسخه بتا نیست.</p>
-</form>
-</section>
-</main>
-<footer><span><span class="greek">Ω·Ψ</span> — <span data-i18n="progress">در حال توسعه</span></span><span>OMEGA SHELL · 2026</span></footer>
-</div>
-<script defer src="/shared/omega-locale.js?v=2"></script>
-<script defer src="/psi/locale.js?v=1"></script>
-<script defer src="/shared/omega-chat.js?v=3"></script>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <a class="brand" href="/explorer">
+          <span class="logo" aria-hidden="true">
+            <svg viewBox="0 0 100 100" fill="none">
+              <path d="M47.2 95.9 A46 46 0 1 1 52.8 95.9 M4 96H47.2 M52.8 96H96" stroke="currentColor" stroke-width="6" stroke-linecap="butt"/>
+            </svg>
+          </span>
+          <span>Ω·Ψ CHAIN ANALYSIS</span>
+        </a>
+        <span class="badge-pill live" id="node-health-pill">
+          <span class="dot-live"></span>
+          <span id="live-tip-text">Solidified: —</span>
+        </span>
+      </div>
+
+      <div class="topbar-controls">
+        <select id="network-select" class="chain-select" aria-label="Network &amp; Asset">
+          <option value="tron:usdt" selected>TRON Mainnet • USDT (TRC-20)</option>
+          <option value="tron:trx" disabled>TRON Mainnet • TRX (Post-MVP)</option>
+          <option value="eth:usdt" disabled>Ethereum • USDT (Multi-Chain Ready)</option>
+          <option value="btc:btc" disabled>Bitcoin • BTC (Multi-Chain Ready)</option>
+        </select>
+        <button type="button" class="btn-ghost" id="btn-open-labels" data-i18n="entitiesBtn">دایرکتوری موجودیت‌ها و برچسب‌ها</button>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="fa" selected>فارسی</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Unified Search -->
+    <section class="search-panel">
+      <form id="search-form" class="search-row">
+        <input
+          id="search-input"
+          class="search-input"
+          type="text"
+          dir="auto"
+          autocomplete="off"
+          placeholder="جستجوی آدرس ترون (T...)، هش تراکنش (64 کاراکتر) یا نام صرافی / موجودیت (مثلاً Nobitex)..."
+        >
+        <button type="submit" id="search-submit" class="btn-primary" data-i18n="searchBtn">تحلیل و ردیابی</button>
+      </form>
+      <div class="search-meta">
+        <div class="quick-chips">
+          <span data-i18n="quickSamples">نمونه‌های سریع:</span>
+          <button type="button" class="sample-chip mono" data-query="TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t">USDT Contract (TR7NHq...)</button>
+          <button type="button" class="sample-chip mono" data-query="TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs">SunSwap / Hub Sample</button>
+          <button type="button" class="sample-chip" data-query="nobitex">Nobitex (IR CEX)</button>
+        </div>
+        <span id="coverage-note" class="mono"></span>
+      </div>
+    </section>
+
+    <div id="error-banner" class="alert-banner hidden"></div>
+
+    <!-- Global Telemetry Strip -->
+    <section class="stats-strip">
+      <div class="stat-mini">
+        <div class="lbl" data-i18n="statTransfers">کل انتقال‌های ایندکس‌شده تتر</div>
+        <div class="val" id="st-transfers">—</div>
+      </div>
+      <div class="stat-mini">
+        <div class="lbl" data-i18n="statVolume">حجم کل تجمعی (USDT)</div>
+        <div class="val" id="st-volume">—</div>
+      </div>
+      <div class="stat-mini">
+        <div class="lbl" data-i18n="statBlocks">بلاک‌های مهروموم و منتشرشده</div>
+        <div class="val" id="st-blocks">—</div>
+      </div>
+      <div class="stat-mini">
+        <div class="lbl" data-i18n="statEntities">موجودیت‌ها / آدرس‌های برچسب‌دار</div>
+        <div class="val" id="st-entities">—</div>
+      </div>
+    </section>
+
+    <!-- Transaction KYT Inspection View (hidden unless searching a 64-char TxID) -->
+    <section id="tx-kyt-view" class="card hidden" style="margin-bottom:18px;">
+      <div class="card-head">
+        <h2 class="card-title" data-i18n="txKytTitle">بررسی ریسک تراکنش (KYT Transaction Inspector)</h2>
+        <span id="tx-risk-badge" class="risk-tier-pill">MINIMAL • 0/100</span>
+      </div>
+      <div class="addr-header">
+        <span class="addr-main" id="tx-hash-display">—</span>
+        <button type="button" class="copy-btn" data-copy-target="tx-hash-display">Copy</button>
+      </div>
+      <ul id="tx-indicators-list" class="indicators-list" style="margin-bottom:14px;"></ul>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="colBlock">بلاک</th>
+              <th data-i18n="colFrom">فرستنده (From)</th>
+              <th data-i18n="colTo">گیرنده (To)</th>
+              <th data-i18n="colAmount">مبلغ (USDT)</th>
+              <th data-i18n="colKind">نوع</th>
+              <th data-i18n="colLegRisk">ریسک</th>
+            </tr>
+          </thead>
+          <tbody id="tx-legs-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Address Profile & KYA Risk Hero -->
+    <section id="address-view">
+      <div class="hero-grid">
+        <!-- Left Card: Address Identity & Summary -->
+        <div class="card">
+          <div class="card-head">
+            <h2 class="card-title" data-i18n="addrOverviewTitle">پروفایل آدرس و خلاصه تراکنش‌ها</h2>
+            <label class="toggle-chk">
+              <input type="checkbox" id="chk-live-balance">
+              <span data-i18n="liveBalToggle">موجودی زنده از فول‌نود</span>
+            </label>
+          </div>
+
+          <div class="addr-header">
+            <span class="addr-main" id="addr-display">—</span>
+            <button type="button" class="copy-btn" data-copy-target="addr-display">Copy</button>
+          </div>
+
+          <div class="entity-badges" id="entity-badges-row"></div>
+
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <div class="k-lbl" data-i18n="kpiReceived">مجموع دریافتی (Total In)</div>
+              <div class="k-val in" id="kpi-in">—</div>
+              <div class="k-sub" id="kpi-first-seen">First seen: —</div>
+            </div>
+            <div class="kpi-box">
+              <div class="k-lbl" data-i18n="kpiSent">مجموع ارسالی (Total Out)</div>
+              <div class="k-val out" id="kpi-out">—</div>
+              <div class="k-sub" id="kpi-last-seen">Last seen: —</div>
+            </div>
+            <div class="kpi-box">
+              <div class="k-lbl" data-i18n="kpiTxCount">تعداد تراکنش / رویداد</div>
+              <div class="k-val" id="kpi-txs">—</div>
+              <div class="k-sub" id="kpi-events">Events: —</div>
+            </div>
+            <div class="kpi-box">
+              <div class="k-lbl" data-i18n="kpiLiveBal">موجودی لحظه‌ای تتر (On-Chain)</div>
+              <div class="k-val" id="kpi-live-bal">—</div>
+              <div class="k-sub" id="kpi-live-block">Block: —</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Card: KYA Risk Assessment -->
+        <div class="card">
+          <div class="card-head">
+            <h2 class="card-title" data-i18n="kyaTitle">ارزیابی ریسک و آلودگی (KYA Haircut Score)</h2>
+            <select id="kya-depth-select" class="chain-select" aria-label="Risk Depth">
+              <option value="1">1 Hop</option>
+              <option value="2">2 Hops</option>
+              <option value="3" selected>3 Hops</option>
+            </select>
+          </div>
+
+          <div class="kya-top">
+            <div class="risk-gauge" id="risk-gauge">
+              <span class="score-num" id="risk-score-num">0</span>
+              <span class="score-max">/ 100</span>
+            </div>
+            <div>
+              <span class="risk-tier-pill" id="risk-tier-pill">MINIMAL</span>
+              <p style="margin:6px 0 0;font-size:12px;color:var(--muted);" id="kya-subtitle">
+                محاسبه بر اساس مدل نسبی Haircut با توقف خودکار روی صرافی‌ها
+              </p>
+            </div>
+          </div>
+
+          <div class="exposure-bars">
+            <div class="exp-row">
+              <span data-i18n="expDirectIn">آلودگی مستقیم ورودی (1-Hop):</span>
+              <strong class="mono" id="exp-dir-in">0%</strong>
+            </div>
+            <div class="exp-row">
+              <span data-i18n="expIndirectIn">آلودگی غیرمستقیم ورودی (2–3 Hop):</span>
+              <strong class="mono" id="exp-ind-in">0%</strong>
+            </div>
+            <div class="exp-row">
+              <span data-i18n="expOut">ریسک خروجی (Direct + Indirect):</span>
+              <strong class="mono" id="exp-out">0%</strong>
+            </div>
+            <div class="exp-row">
+              <span data-i18n="expService">تعامل با صرافی‌ها و سرویس‌ها:</span>
+              <strong class="mono" id="exp-svc">0%</strong>
+            </div>
+          </div>
+
+          <ul class="indicators-list" id="kya-indicators"></ul>
+        </div>
+      </div>
+
+      <!-- Investigation Workspace Tabs -->
+      <section class="card">
+        <div class="tabs-bar">
+          <div class="tab-btns">
+            <button type="button" class="tab-btn active" data-tab="transfers" data-i18n="tabTransfers">تراکنش‌ها (Transfers &amp; KYT)</button>
+            <button type="button" class="tab-btn" data-tab="counterparties" data-i18n="tabCounterparties">طرف‌حساب‌های اصلی (Counterparties)</button>
+            <button type="button" class="tab-btn" data-tab="graph" data-i18n="tabGraph">گراف جریان پول (Flow Graph)</button>
+          </div>
+          <span class="badge-pill" id="tab-status-hint">TRON USDT</span>
+        </div>
+
+        <!-- TAB 1: Transfers -->
+        <div id="panel-transfers">
+          <div class="filter-toolbar">
+            <select id="tx-dir-filter">
+              <option value="all" data-i18n="dirAll">همه جهت‌ها (In &amp; Out)</option>
+              <option value="in" data-i18n="dirIn">فقط ورودی (Incoming)</option>
+              <option value="out" data-i18n="dirOut">فقط خروجی (Outgoing)</option>
+            </select>
+            <input type="number" id="tx-min-usdt" min="0" step="any" placeholder="حداقل مبلغ (USDT)">
+            <label class="toggle-chk">
+              <input type="checkbox" id="chk-hide-zero" checked>
+              <span data-i18n="hidePoison">حذف اسپم ۰ تتر (Address Poisoning)</span>
+            </label>
+            <button type="button" class="btn-ghost" id="btn-apply-tx-filter" data-i18n="applyFilter">اعمال فیلتر</button>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-i18n="colDir">جهت</th>
+                  <th data-i18n="colTxHash">هش تراکنش</th>
+                  <th data-i18n="colBlockTime">بلاک / زمان</th>
+                  <th data-i18n="colCounterparty">طرف‌حساب و هویت (Entity)</th>
+                  <th data-i18n="colAmount">مبلغ (USDT)</th>
+                  <th data-i18n="colAction">عملیات</th>
+                </tr>
+              </thead>
+              <tbody id="transfers-tbody"></tbody>
+            </table>
+          </div>
+          <div style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;">
+            <span id="tx-page-info" style="font-size:12px;color:var(--muted);"></span>
+            <button type="button" class="btn-ghost hidden" id="btn-next-tx-page" data-i18n="nextPage">صفحه بعد →</button>
+          </div>
+        </div>
+
+        <!-- TAB 2: Counterparties -->
+        <div id="panel-counterparties" class="hidden">
+          <div class="filter-toolbar">
+            <label class="toggle-chk">
+              <input type="checkbox" id="chk-cp-hide-zero" checked>
+              <span data-i18n="hidePoison">حذف اسپم ۰ تتر (Address Poisoning)</span>
+            </label>
+            <button type="button" class="btn-ghost" id="btn-reload-cp" data-i18n="refreshBtn">به‌روزرسانی</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th data-i18n="colCounterparty">آدرس و هویت (Entity)</th>
+                  <th data-i18n="colRecFrom">دریافتی از (USDT)</th>
+                  <th data-i18n="colSentTo">ارسالی به (USDT)</th>
+                  <th data-i18n="colTotalVol">حجم کل (USDT)</th>
+                  <th data-i18n="colCount">تعداد</th>
+                  <th data-i18n="colAction">ردیابی</th>
+                </tr>
+              </thead>
+              <tbody id="counterparties-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- TAB 3: Interactive Flow Graph -->
+        <div id="panel-graph" class="hidden">
+          <div class="filter-toolbar">
+            <select id="g-depth">
+              <option value="1">1 Hop</option>
+              <option value="2" selected>2 Hops</option>
+              <option value="3">3 Hops</option>
+            </select>
+            <select id="g-direction">
+              <option value="both" data-i18n="gDirBoth">ورودی و خروجی (Both)</option>
+              <option value="in" data-i18n="gDirIn">منشأ پول (Incoming Only)</option>
+              <option value="out" data-i18n="gDirOut">مقصد پول (Outgoing Only)</option>
+            </select>
+            <input type="number" id="g-min-usdt" min="0" step="any" placeholder="حداقل حجم یال (USDT)">
+            <label class="toggle-chk">
+              <input type="checkbox" id="g-stop-hubs" checked>
+              <span data-i18n="gStopHubs">توقف روی صرافی‌ها (Stop at Hubs)</span>
+            </label>
+            <label class="toggle-chk">
+              <input type="checkbox" id="g-group-entity">
+              <span data-i18n="gGroupEntity">تجمیع بر اساس Entity</span>
+            </label>
+            <button type="button" class="btn-primary" style="padding:6px 14px;" id="btn-render-graph" data-i18n="traceBtn">ترسیم گراف</button>
+            <button type="button" class="btn-ghost" id="btn-export-json">JSON</button>
+            <button type="button" class="btn-ghost" id="btn-export-csv">CSV</button>
+          </div>
+
+          <div class="graph-layout">
+            <div class="graph-canvas-wrap">
+              <svg id="flow-svg" class="graph-svg" viewBox="0 0 920 490">
+                <defs>
+                  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#94a3b8"/>
+                  </marker>
+                  <marker id="arrow-risk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#d71920"/>
+                  </marker>
+                </defs>
+                <g id="svg-viewport"></g>
+              </svg>
+              <div class="graph-legend">
+                <span class="leg-item"><span class="leg-dot" style="background:#142039;"></span> <span data-i18n="legTarget">آدرس هدف</span></span>
+                <span class="leg-item"><span class="leg-dot" style="background:#006f53;"></span> <span data-i18n="legHub">صرافی / هاب (توقف)</span></span>
+                <span class="leg-item"><span class="leg-dot" style="background:#d71920;"></span> <span data-i18n="legIllicit">تحریمی / بلک‌لیست / اسکم</span></span>
+                <span class="leg-item"><span class="leg-dot" style="background:#475569;"></span> <span data-i18n="legUnknown">ناشناس</span></span>
+              </div>
+            </div>
+
+            <aside class="inspector-box">
+              <div>
+                <h4 data-i18n="inspectorTitle">بازرس گره و مسیر (Node Inspector)</h4>
+                <div id="inspector-content" style="font-size:12px;color:var(--muted);">
+                  روی هر گره یا یال در گراف کلیک کنید تا جزئیات هویت، سطح ریسک و آدرس‌های عضو خوشه نمایش داده شود.
+                </div>
+              </div>
+              <div id="inspector-actions" class="hidden" style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn-primary" style="padding:7px 12px;font-size:12px;" id="btn-pivot-node" data-i18n="pivotBtn">ردیابی این آدرس</button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Entities & Labels Directory + Admin Import Modal -->
+  <div class="modal-backdrop" id="labels-modal">
+    <div class="modal-card">
+      <div class="card-head">
+        <h3 class="card-title" data-i18n="modalTitle">دایرکتوری موجودیت‌ها (Entities) و ورود دیتاست جدید</h3>
+        <button type="button" class="btn-ghost" id="btn-close-labels">✕</button>
+      </div>
+      <div class="filter-toolbar">
+        <input type="text" id="lbl-search-q" class="search-input" style="padding:7px 11px;" placeholder="جستجوی نام صرافی یا آدرس...">
+        <select id="lbl-search-cat">
+          <option value="">همه دسته‌ها</option>
+          <option value="exchange">Exchange (صرافی)</option>
+          <option value="tether_blacklist">Tether Blacklist</option>
+          <option value="sanctioned">OFAC Sanctioned</option>
+          <option value="scam">Scam / Phishing</option>
+          <option value="dex">DEX</option>
+          <option value="bridge">Bridge</option>
+        </select>
+        <button type="button" class="btn-primary" style="padding:7px 14px;" id="btn-search-labels" data-i18n="searchBtn">جستجو</button>
+      </div>
+      <div class="table-wrap" style="max-height:240px;overflow-y:auto;margin-bottom:16px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Entity</th>
+              <th>Address</th>
+              <th>Role</th>
+              <th>Source</th>
+              <th>Confidence</th>
+            </tr>
+          </thead>
+          <tbody id="labels-dir-tbody"></tbody>
+        </table>
+      </div>
+
+      <details style="border-top:1px solid var(--line);padding-top:12px;">
+        <summary style="cursor:pointer;font-weight:600;font-size:12.5px;">افزودن برچسب جدید (Admin JSON/CSV Importer)</summary>
+        <div style="margin-top:10px;display:grid;gap:8px;">
+          <input type="password" id="admin-token-input" class="search-input" style="padding:7px 10px;" placeholder="OMEGA_PSI_ADMIN_TOKEN (Bearer)">
+          <input type="text" id="admin-source-key" class="search-input" style="padding:7px 10px;" value="manual_analyst_seed" placeholder="source_key">
+          <textarea id="admin-json-payload" rows="4" style="width:100%;font-family:var(--mono);font-size:11.5px;border:1px solid var(--line-strong);border-radius:8px;padding:8px;" placeholder='{"records":[{"address":"T...","entity_slug":"nobitex","display_name":"Nobitex","category":"exchange","role":"hot_wallet","confidence":90,"source_ref":"manual://verify"}]}'></textarea>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <label class="toggle-chk"><input type="checkbox" id="admin-dry-run" checked> Dry-Run Preview</label>
+            <label class="toggle-chk"><input type="checkbox" id="admin-verify-ch"> Verify On-Chain (ClickHouse)</label>
+            <button type="button" class="btn-primary" style="padding:7px 14px;" id="btn-submit-import">اجرای ایمپورت</button>
+          </div>
+          <pre id="admin-import-result" class="mono" style="font-size:11px;background:var(--soft);padding:8px;border-radius:8px;margin:0;white-space:pre-wrap;"></pre>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <script src="explorer.js?v=1"></script>
 </body>
 </html>

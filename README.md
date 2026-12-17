@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/omega-psi.svg" alt="OmegaPsi logo" width="120" />
+</p>
+
 # Ω.Ψ — OmegaPsi
 On-chain Analytics AI Plugin. Product definition: Omega Shell V0.4.
 **Status: R&D source recovery, not an accepted product or release.**

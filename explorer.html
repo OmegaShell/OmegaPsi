@@ -13,7 +13,7 @@
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand-group">
-        <a class="brand" href="/explorer">
+        <a class="brand" href="./">
           <span class="logo" aria-hidden="true">
             <svg viewBox="0 0 100 100" fill="none">
               <path d="M47.2 95.9 A46 46 0 1 1 52.8 95.9 M4 96H47.2 M52.8 96H96" stroke="currentColor" stroke-width="6" stroke-linecap="butt"/>
@@ -53,13 +53,14 @@
           type="text"
           dir="auto"
           autocomplete="off"
-          placeholder="جستجوی آدرس ترون (T...)، هش تراکنش (64 کاراکتر) یا نام صرافی / موجودیت (مثلاً Nobitex)..."
+          data-i18n-placeholder="searchPlaceholder" placeholder="جستجوی آدرس ترون (T...)، هش تراکنش، شماره بلاک یا نام صرافی (مثلاً Binance)..."
         >
         <button type="submit" id="search-submit" class="btn-primary" data-i18n="searchBtn">تحلیل و ردیابی</button>
       </form>
       <div class="search-meta">
         <div class="quick-chips">
           <span data-i18n="quickSamples">نمونه‌های سریع:</span>
+          <button type="button" class="sample-chip mono" data-query="TMuA6YqfCeX8EhbfYEg5y7S4DqzSJireY9">Binance Hot (TMuA6Y...)</button>
           <button type="button" class="sample-chip mono" data-query="TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t">USDT Contract (TR7NHq...)</button>
           <button type="button" class="sample-chip mono" data-query="TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs">SunSwap / Hub Sample</button>
           <button type="button" class="sample-chip" data-query="nobitex">Nobitex (IR CEX)</button>
@@ -82,11 +83,38 @@
       </div>
       <div class="stat-mini">
         <div class="lbl" data-i18n="statBlocks">بلاک‌های مهروموم و منتشرشده</div>
-        <div class="val" id="st-blocks">—</div>
+        <div class="val mono" id="st-blocks">—</div>
       </div>
       <div class="stat-mini">
         <div class="lbl" data-i18n="statEntities">موجودیت‌ها / آدرس‌های برچسب‌دار</div>
-        <div class="val" id="st-entities">—</div>
+        <div class="val mono" id="st-entities">—</div>
+      </div>
+    </section>
+
+    <!-- Block Inspector View (hidden unless searching a block height) -->
+    <section id="block-view" class="card hidden" style="margin-bottom:18px;">
+      <div class="card-head">
+        <h2 class="card-title" data-i18n="blockTitle">بررسی بلاک (Block Inspector)</h2>
+        <span id="block-solid-badge" class="badge-pill live">SOLIDIFIED</span>
+      </div>
+      <div class="kpi-grid" style="margin-bottom:14px;">
+        <div class="kpi-box"><div class="k-lbl" data-i18n="colBlock">ارتفاع بلاک</div><div class="k-val" id="blk-height">—</div></div>
+        <div class="kpi-box"><div class="k-lbl" data-i18n="blkTime">زمان بلاک</div><div class="k-val" id="blk-time">—</div></div>
+        <div class="kpi-box"><div class="k-lbl" data-i18n="blkHash">هش بلاک (Block Hash)</div><div class="k-val" style="font-size:12px;" id="blk-hash">—</div></div>
+        <div class="kpi-box"><div class="k-lbl" data-i18n="blkTransfers">تعداد انتقال‌های تتر</div><div class="k-val" id="blk-tx-count">—</div></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="colTxHash">هش تراکنش</th>
+              <th data-i18n="colFrom">فرستنده (From)</th>
+              <th data-i18n="colTo">گیرنده (To)</th>
+              <th data-i18n="colAmount">مبلغ (USDT)</th>
+            </tr>
+          </thead>
+          <tbody id="block-transfers-tbody"></tbody>
+        </table>
       </div>
     </section>
 

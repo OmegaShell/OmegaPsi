@@ -29,6 +29,26 @@
     fa: {
       entitiesBtn: "دایرکتوری موجودیت‌ها و برچسب‌ها",
       searchBtn: "تحلیل و ردیابی",
+      searchPlaceholder: "جستجوی آدرس ترون (T...)، هش تراکنش، شماره بلاک یا نام صرافی...",
+      blockTitle: "بررسی بلاک (Block Inspector)",
+      blkTime: "زمان بلاک",
+      blkHash: "هش بلاک (Block Hash)",
+      blkTransfers: "تعداد انتقال‌های تتر",
+      colBlock: "بلاک",
+      colFrom: "فرستنده (From)",
+      colTo: "گیرنده (To)",
+      colAmount: "مبلغ (USDT)",
+      colKind: "نوع",
+      colLegRisk: "ریسک",
+      colDir: "جهت",
+      colTxHash: "هش تراکنش",
+      colBlockTime: "بلاک / زمان",
+      colCounterparty: "طرف‌حساب و هویت (Entity)",
+      colAction: "عملیات",
+      colRecFrom: "دریافتی از (USDT)",
+      colSentTo: "ارسالی به (USDT)",
+      colTotalVol: "حجم کل (USDT)",
+      colCount: "تعداد",
       quickSamples: "نمونه‌های سریع:",
       statTransfers: "کل انتقال‌های ایندکس‌شده تتر",
       statVolume: "حجم کل تجمعی (USDT)",
@@ -73,6 +93,26 @@
     en: {
       entitiesBtn: "Entities & Labels Directory",
       searchBtn: "Analyze & Trace",
+      searchPlaceholder: "Search TRON address (T...), Tx Hash, Block Height, or Entity...",
+      blockTitle: "Block Inspector",
+      blkTime: "Block Timestamp",
+      blkHash: "Block Hash",
+      blkTransfers: "USDT Transfers in Block",
+      colBlock: "Block",
+      colFrom: "From",
+      colTo: "To",
+      colAmount: "Amount (USDT)",
+      colKind: "Kind",
+      colLegRisk: "Risk",
+      colDir: "Direction",
+      colTxHash: "Transaction Hash",
+      colBlockTime: "Block / Time",
+      colCounterparty: "Counterparty & Entity",
+      colAction: "Action",
+      colRecFrom: "Received From (USDT)",
+      colSentTo: "Sent To (USDT)",
+      colTotalVol: "Total Volume (USDT)",
+      colCount: "Events",
       quickSamples: "Quick presets:",
       statTransfers: "Indexed USDT Transfers",
       statVolume: "Cumulative Volume (USDT)",
@@ -228,6 +268,10 @@
       const k = el.getAttribute("data-i18n");
       if (dict[k]) el.textContent = dict[k];
     });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const k = el.getAttribute("data-i18n-placeholder");
+      if (dict[k]) el.setAttribute("placeholder", dict[k]);
+    });
   }
 
   async function ensureLabelsCached(addresses) {
@@ -283,7 +327,7 @@
     state.txCursor = null;
     state.txPageNumber = 1;
 
-    $("tx-kyt-view").classList.add("hidden");
+    $("tx-kyt-view").classList.add("hidden"); $("block-view")?.classList.add("hidden");
     $("address-view").classList.remove("hidden");
     $("search-input").value = addr;
     $("addr-display").textContent = addr;
@@ -390,7 +434,13 @@
       tbody.innerHTML = `<tr><td colspan="6" style="color:var(--muted);">در حال بارگذاری تراکنش‌ها...</td></tr>`;
     }
 
-    const data = await apiGet(`/v1/psi/tron/usdt/address/${encodeURIComponent(addr)}/transfers?${qs}`);
+    let data;
+    try {
+      data = await apiGet(`/v1/psi/tron/usdt/address/${encodeURIComponent(addr)}/transfers?${qs}`);
+    } catch (err) {
+      tbody.innerHTML = `<tr><td colspan="6" style="color:var(--red);">خطا در دریافت تراکنش‌ها: ${escapeHtml(err.message)}</td></tr>`;
+      return;
+    }
     const items = data.items || [];
     state.txCursor = data.next_cursor || null;
 
@@ -444,9 +494,13 @@
     const tbody = $("counterparties-tbody");
     tbody.innerHTML = `<tr><td colspan="7" style="color:var(--muted);">در حال محاسبه طرف‌حساب‌ها...</td></tr>`;
 
-    const data = await apiGet(
-      `/v1/psi/tron/usdt/address/${encodeURIComponent(addr)}/counterparties?limit=25&include_zero_value=${incZero}`
-    );
+    let data;
+    try {
+      data = await apiGet(`/v1/psi/tron/usdt/address/${encodeURIComponent(addr)}/counterparties?limit=25&include_zero_value=${incZero}`);
+    } catch (err) {
+      tbody.innerHTML = `<tr><td colspan="7" style="color:var(--red);">خطا در دریافت طرف‌حساب‌ها: ${escapeHtml(err.message)}</td></tr>`;
+      return;
+    }
     const list = data.counterparties || [];
     if (!list.length) {
       tbody.innerHTML = `<tr><td colspan="7" style="color:var(--muted);">طرف‌حسابی یافت نشد.</td></tr>`;
@@ -674,6 +728,7 @@
     state.currentTxId = txId;
 
     $("address-view").classList.add("hidden");
+    $("block-view")?.classList.add("hidden");
     $("tx-kyt-view").classList.remove("hidden");
     $("search-input").value = txId;
     $("tx-hash-display").textContent = txId;
@@ -751,6 +806,35 @@
   async function handleUnifiedSearch(rawQuery) {
     const q = String(rawQuery || "").trim();
     if (!q) return;
+
+    // 0. Block Height (digits)
+    if (/^[0-9]{1,10}$/.test(q)) {
+      showError("");
+      $("address-view").classList.add("hidden");
+      $("tx-kyt-view").classList.add("hidden");
+      $("block-view").classList.remove("hidden");
+      $("blk-height").textContent = `#${formatInt(q)}`;
+      $("block-transfers-tbody").innerHTML = `<tr><td colspan="4" style="color:var(--muted);">در حال دریافت اطلاعات بلاک...</td></tr>`;
+      try {
+        const bres = await apiGet(`/v1/psi/block/${encodeURIComponent(q)}`);
+        const info = bres.block || {};
+        const txs = bres.transfers || [];
+        $("blk-time").textContent = formatTs(info.timestamp_ms);
+        $("blk-hash").textContent = info.block_hash || "Not indexed yet";
+        $("blk-tx-count").textContent = `${formatInt(txs.length)} USDT transfers`;
+        $("block-transfers-tbody").innerHTML = txs.length
+          ? txs.map((t) => `<tr>
+              <td><button type="button" class="link-btn" data-inspect-tx="${escapeHtml(t.tx_id)}">${escapeHtml(shortAddr(t.tx_id))}</button></td>
+              <td><button type="button" class="link-btn" data-pivot-addr="${escapeHtml(t.from_address)}">${escapeHtml(shortAddr(t.from_address))}</button> ${renderEntityChip(t.from_address, t.from_attribution)}</td>
+              <td><button type="button" class="link-btn" data-pivot-addr="${escapeHtml(t.to_address)}">${escapeHtml(shortAddr(t.to_address))}</button> ${renderEntityChip(t.to_address, t.to_attribution)}</td>
+              <td class="mono">${formatUsdt(t.raw_amount)}</td>
+            </tr>`).join("")
+          : `<tr><td colspan="4" style="color:var(--muted);">انتقال تتری در این بلاک ثبت نشده یا هنوز ایندکس نشده است.</td></tr>`;
+      } catch (err) {
+        $("block-transfers-tbody").innerHTML = `<tr><td colspan="4" style="color:var(--red);">خطا: ${escapeHtml(err.message)}</td></tr>`;
+      }
+      return;
+    }
 
     // 1. 64-char hex Transaction Hash
     if (/^(?:0x)?[0-9a-fA-F]{64}$/.test(q)) {

@@ -5,7 +5,33 @@
 <!-- omega-product-overview -->
 # Ω.Ψ — OmegaPsi
 
-On-chain analytics, graph analysis and blockchain intelligence. Current repository contains recovered source snapshots; not a production release.
+### Multi-Blockchain Analytics & Intelligence
+
+OmegaPsi is the blockchain analytics and intelligence layer of OmegaShell, designed to transform blockchain data into structured, measurable and actionable information.
+
+## Capabilities & Development Goals
+
+- Transaction flow analysis
+- Address and wallet profiling
+- Graph and network analysis
+- Asset movement monitoring
+- Historical blockchain data analysis
+- AI-assisted blockchain intelligence
+- Structured analytical reports.
+
+## Ecosystem Integration
+
+OmegaPsi is designed to combine blockchain connectivity from OmegaPi, indexed data from OmegaXi and intelligent interaction through Omega AI.
+
+## Current Status
+
+Research, source recovery and analytical prototype development. Production readiness has not been established.
+
+## Origin & License
+
+Based on recovered Omega analytics implementations and internal research, with source provenance documented separately.
+
+[OmegaShell ecosystem](https://github.com/OmegaShell)
 
 ---
 <!-- end omega-product-overview -->

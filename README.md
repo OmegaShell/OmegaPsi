@@ -8,6 +8,28 @@
 
 OmegaPsi is the blockchain analytics and intelligence layer of OmegaShell, designed to transform blockchain data into structured, measurable and actionable information.
 
+<!-- omega-readiness-v1 -->
+
+## Development at a glance
+
+**Running analytics prototype** · ■■■□□ **3/5** · updated 2026-12-21
+
+A v0.4 API and indexers are running with PostgreSQL and ClickHouse. Deployed source provenance and analytics acceptance remain open.
+
+**Source strategy:** [Recovered-source provenance](docs/01-Provenance.md). Hamed’s current repository link is pending.
+
+**Next release gate:** Obtain Hamed’s source and compare open-source analytics engines; verify data coverage and results.
+
+<details><summary>How to read readiness</summary>
+
+Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+
+R&D publication on rpcnode.ir is independent of commercial deployment approval.
+
+</details>
+
+<!-- end omega-readiness-v1 -->
+
 ## Capabilities & Development Goals
 
 - Transaction flow analysis

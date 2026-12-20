@@ -12,13 +12,13 @@ OmegaPsi is the blockchain analytics and intelligence layer of OmegaShell, desig
 
 ## Development at a glance
 
-<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-3.svg" width="156" alt="Application — 3/6"/> **Application · 3/6** — Analytics prototype with running API
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-5.svg" width="156" alt="Plugin — 5/6"/> **Plugin · 5/6** — Analytics plugin in Omega AI
 
-v0.4 API and indexers are running; a functional analytics API response and deployed source provenance have not been independently verified in this assessment.
+The v0.4 analytics API responds to health and statistics requests. The registered get_tron_usdt_history_summary executor returned ok=true with six published block ranges on 2026-12-21. Coverage is partial; the full natural-language turn was not repeated in this review.
 
 **Source strategy:** [Recovered-source provenance](docs/01-Provenance.md). Hamed’s current repository link is pending.
 
-**Next step:** Obtain Hamed’s source and compare open-source analytics engines; verify data coverage and results.
+**Next step:** Validate external MCP discovery and execution, data coverage and deployed source provenance.
 
 **Commercial launch:** separate product-owner acceptance; not certified by this review.
 

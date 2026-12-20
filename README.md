@@ -8,27 +8,23 @@
 
 OmegaPsi is the blockchain analytics and intelligence layer of OmegaShell, designed to transform blockchain data into structured, measurable and actionable information.
 
-<!-- omega-readiness-v1 -->
+<!-- omega-maturity-v2 -->
 
 ## Development at a glance
 
-**Running analytics prototype** · ■■■□□ **3/5** · updated 2026-12-21
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-3.svg" width="156" alt="Application — 3/6"/> **Application · 3/6** — Analytics prototype with running API
 
-A v0.4 API and indexers are running with PostgreSQL and ClickHouse. Deployed source provenance and analytics acceptance remain open.
+v0.4 API and indexers are running; a functional analytics API response and deployed source provenance have not been independently verified in this assessment.
 
 **Source strategy:** [Recovered-source provenance](docs/01-Provenance.md). Hamed’s current repository link is pending.
 
-**Next release gate:** Obtain Hamed’s source and compare open-source analytics engines; verify data coverage and results.
+**Next step:** Obtain Hamed’s source and compare open-source analytics engines; verify data coverage and results.
 
-<details><summary>How to read readiness</summary>
+**Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
 
-R&D publication on rpcnode.ir is independent of commercial deployment approval.
-
-</details>
-
-<!-- end omega-readiness-v1 -->
+<!-- end omega-maturity-v2 -->
 
 ## Capabilities & Development Goals
 

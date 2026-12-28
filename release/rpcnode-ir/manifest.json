@@ -1,0 +1,23 @@
+{
+  "module": "OmegaPsi",
+  "deployed_release": "omega-2026.12.29-r1",
+  "gateway_commit": "40cb36988748597c6a56a6f41dc75293a0ae3f5f",
+  "xi_commit": "17cab2bdd372a47ff85e16f4b1269292e87f1c3b",
+  "psi_rpc_graph_commit": "a65e0a94a18b9bae8c826d615ecaafcc6589363e",
+  "pi_native_fees_commit": "ed3f63354f338c0e2551a59e6b2609963cd64af7",
+  "files": {
+    "release/rpcnode-ir/psi/index.html": "1d3123d09ab8c51008e815be1cab22115784109f82b660a0487daeb26a16ddb7",
+    "release/rpcnode-ir/psi/locale.js": "eb843eaa8a421a5be401947dc0b9b90d94675ef41f71d880805ebfaa5e566f1e",
+    "release/rpcnode-ir/psi/psi-language.js": "642410f9d0dff909d8a55682d07a9cf3abd0d6762a14cd6b0baa7589e48fc455",
+    "release/rpcnode-ir/psi/psi-readonly-ui.js": "9f30d206484fdf928e607fd44a37ce298f1abc76014c887c03ad617d8c60c4d8",
+    "release/rpcnode-ir/psi/public-lists.json": "f19fb415159bbb87916ced6dca33581869bb76abd7e8fd1cc48aa8eb5f940ff8",
+    "release/rpcnode-ir/assets/omega-psi.svg": "9c424947e05fd8c75d0dd66621c39b3131081e75db7e4de95fba6ad54d3c24a9",
+    "release/rpcnode-ir/assets/Comfortaa.ttf": "0fc3f45dc48b614db9c39181502544b37217ecbf8bee2fb35886992bc96c5bd3",
+    "release/rpcnode-ir/assets/Comfortaa-OFL.txt": "bc85bae0b512b799bbfb2b916e4d0a34cfd963d09778cd783e248b479e67760a",
+    "release/rpcnode-ir/assets/Vazirmatn.ttf": "696249a2c74b39ffdef55de4df2809c5b639d3ff80d618d8160a095d2fd49dca",
+    "release/rpcnode-ir/assets/Vazirmatn-OFL.txt": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
+    "services/readonly-api/psi_readonly.py": "9634601e797b4fb37d77da547bbd4a7c6909d0dc3211d59ac97c599c16080905",
+    "release/rpcnode-ir/README.md": "d8f41682f5e22f276d148956a15f89b719ce8675a5132c4896aa9395a8fbf70b"
+  },
+  "notes": "Exact runtime UI/backend source; historical scope is TRON USDT published coverage. No secrets, DB backup or new indexer."
+}

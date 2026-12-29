@@ -14,7 +14,11 @@ OmegaPsi is the blockchain analytics and intelligence layer of OmegaShell, desig
 
 <img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-6.svg" width="156" alt="MCP — 6/6"/> **MCP · 6/6** — Analysis and documented attribution over MCP
 
-Verified Chain Master 1.4.0 exposes published TRON USDT analysis and Bitcoin UTXO graph expansion, asynchronous block screening and address/transaction alerts. Block 170 completed 2/2; source assertions are dated and not a risk score. Historical coverage is partial.
+Verified Omega (Chain Commander) exposes published TRON USDT analysis and Bitcoin UTXO graph expansion, asynchronous block screening and address/transaction alerts. Block 170 completed 2/2; source assertions are dated and not a risk score. Historical coverage is partial.
+
+The Omega private plugin 1.7.1 was exercised on 2026-12-29. Native MCP Risk Scanner and Fund Tracer rendered in ChatGPT; known dated list match returned source evidence, and a historical BTC UTXO outpoint was expanded live from seven nodes/seven edges to eight/eight, preserving the original graph. The published TRON USDT historical span is partial; non-Bitcoin expansion is not equivalent. No risk scores or identities are inferred.
+
+[Connection guide](https://rpcnode.ir/mcp/) · API and UI coverage are network-specific.
 
 **Source strategy:** [Recovered-source provenance](docs/01-Provenance.md), [Bitcoin graph r5](services/bitcoin/) and [screening r5](services/bitcoin-screening/).
 

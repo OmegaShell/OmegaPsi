@@ -1,0 +1,2 @@
+# OmegaPsi Bitcoin UTXO graph (r5)
+Reads Pi native RPC, builds directionally verified UTXO graph including script-only outputs and exact outpoints, and exposes bounded expansion. OFAC public snapshot included; broader attribution from sibling bitcoin-screening service source. No full historical Bitcoin index. Runtime source snapshot matches the deployed r5 registry. Private data and runtime evidence DB are excluded.

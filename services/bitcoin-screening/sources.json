@@ -1,0 +1,118 @@
+{
+  "sources": [
+    {
+      "source_key": "ofac_sdn",
+      "chain_id": "bitcoin",
+      "source_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML",
+      "source_published_at": "12/18/2026",
+      "last_assertion_update": "2026-12-18",
+      "last_synced_at": "2026-12-29T01:37:30.285952+00:00",
+      "sha256": "85678d080394baa053f1cd85ad69e1a3586d781ea17e371e1cc9ef8de4623873",
+      "assertions": 533,
+      "source_assertions": 534,
+      "excluded_format_mismatch": 1,
+      "distinct_addresses": 531,
+      "source_id": "ofac_sdn",
+      "type": "sanctions",
+      "confidence": "official_list",
+      "validated_unique_addresses": 531
+    },
+    {
+      "source_id": "graphsense_ransomware",
+      "title": "Ransomware Tagpack",
+      "source_url": "https://zenodo.org/record/1238041#.XLQwopMzZR4",
+      "source_pack_lastmod": "2021-11-14",
+      "last_synced_at": "2026-12-29T02:22:13.848512+00:00",
+      "count": 7178,
+      "excluded": 0,
+      "repository_commit": "07af68097e5eef2418acab8a125f4073c2869f6a",
+      "license": "MIT (tagpack repository)",
+      "type": "ransomware"
+    },
+    {
+      "source_id": "graphsense_ransomwhere",
+      "title": "Ransomwhere tag pack",
+      "source_url": "https://ransomwhe.re/",
+      "source_pack_lastmod": "2022-02-15",
+      "last_synced_at": "2026-12-29T02:22:13.848512+00:00",
+      "count": 7457,
+      "excluded": 0,
+      "repository_commit": "07af68097e5eef2418acab8a125f4073c2869f6a",
+      "license": "MIT (tagpack repository)",
+      "type": "ransomware"
+    },
+    {
+      "source_id": "graphsense_sextortion_excello",
+      "title": "Talos Sextortion Tagpack",
+      "source_url": "https://github.com/MatteoRomiti/Sextortion_Spam_Bitcoin",
+      "source_pack_lastmod": "2021-11-15",
+      "last_synced_at": "2026-12-29T02:22:13.848512+00:00",
+      "count": 12521,
+      "excluded": 6,
+      "repository_commit": "07af68097e5eef2418acab8a125f4073c2869f6a",
+      "license": "MIT (tagpack repository)",
+      "type": "sextortion"
+    },
+    {
+      "source_id": "graphsense_sextortion_talos",
+      "title": "Talos Sextortion Tagpack",
+      "source_url": "https://blog.talosintelligence.com/2018/10/anatomy-of-sextortion-scam.html",
+      "source_pack_lastmod": "2019-08-06",
+      "last_synced_at": "2026-12-29T02:22:13.848512+00:00",
+      "count": 58600,
+      "excluded": 0,
+      "repository_commit": "07af68097e5eef2418acab8a125f4073c2869f6a",
+      "license": "MIT (tagpack repository)",
+      "type": "sextortion"
+    },
+    {
+      "source_id": "graphsense_electrum_phishing",
+      "title": "Electrum Phishing Tagpack",
+      "source_url": null,
+      "source_pack_lastmod": "2021-11-12",
+      "last_synced_at": "2026-12-29T02:22:13.848512+00:00",
+      "count": 3,
+      "excluded": 0,
+      "repository_commit": "07af68097e5eef2418acab8a125f4073c2869f6a",
+      "license": "MIT (tagpack repository)",
+      "type": "phishing"
+    },
+    {
+      "source_id": "graphsense_twitter_hack_scam",
+      "title": "Twitter Hack Scam Tagpack",
+      "source_url": null,
+      "source_pack_lastmod": "2021-11-12",
+      "last_synced_at": "2026-12-29T02:22:13.848512+00:00",
+      "count": 3,
+      "excluded": 0,
+      "repository_commit": "07af68097e5eef2418acab8a125f4073c2869f6a",
+      "license": "MIT (tagpack repository)",
+      "type": "scam"
+    },
+    {
+      "source_id": "graphsense_africrypt-hack",
+      "title": "Africrypt TagPack",
+      "source_url": null,
+      "source_pack_lastmod": "2021-12-23",
+      "last_synced_at": "2026-12-29T02:22:13.848512+00:00",
+      "count": 1,
+      "excluded": 0,
+      "repository_commit": "07af68097e5eef2418acab8a125f4073c2869f6a",
+      "license": "MIT (tagpack repository)",
+      "type": "service_hack"
+    },
+    {
+      "source_id": "graphsense_binance_hack",
+      "title": "GraphSense Binance",
+      "source_url": "https://www.coindesk.com/hackers-steal-40-7-million-in-bitcoin-from-crypto-exchange-binance",
+      "source_pack_lastmod": "2021-11-12",
+      "last_synced_at": "2026-12-29T02:22:13.848512+00:00",
+      "count": 44,
+      "excluded": 0,
+      "repository_commit": "07af68097e5eef2418acab8a125f4073c2869f6a",
+      "license": "MIT (tagpack repository)",
+      "type": "service_hack"
+    }
+  ],
+  "unique_addresses": 70595
+}

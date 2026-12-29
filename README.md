@@ -12,17 +12,17 @@ OmegaPsi is the blockchain analytics and intelligence layer of OmegaShell, desig
 
 ## Development at a glance
 
-<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-5.svg" width="156" alt="Plugin — 5/6"/> **Plugin · 5/6** — Analytics plugin in Omega AI
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-6.svg" width="156" alt="MCP — 6/6"/> **MCP · 6/6** — Analysis and documented attribution over MCP
 
-The v0.4 analytics API responds to health and statistics requests. The registered get_tron_usdt_history_summary executor returned ok=true with six published block ranges on 2026-12-21. Coverage is partial; the full natural-language turn was not repeated in this review.
+Verified Chain Master 1.4.0 exposes published TRON USDT analysis and Bitcoin UTXO graph expansion, asynchronous block screening and address/transaction alerts. Block 170 completed 2/2; source assertions are dated and not a risk score. Historical coverage is partial.
 
-**Source strategy:** [Recovered-source provenance](docs/01-Provenance.md). Hamed’s current repository link is pending.
+**Source strategy:** [Recovered-source provenance](docs/01-Provenance.md), [Bitcoin graph r5](services/bitcoin/) and [screening r5](services/bitcoin-screening/).
 
-**Next step:** Validate external MCP discovery and execution, data coverage and deployed source provenance.
+**Next step:** Validate complete coverage and current source refresh; preserve explicit limitations and evidence.
 
 **Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-29
 
 <!-- end omega-maturity-v2 -->
 
